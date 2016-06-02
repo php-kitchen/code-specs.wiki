@@ -15,3 +15,4 @@ PHPUnit Tester also decorates errors output so, for example, if "IncomeService" 
 Wiki contains following paragraphs:
 * [[Installing|Installing]]
 * [[Usage|Usage]]
+* [[Examples|Examples]]
